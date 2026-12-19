@@ -26,9 +26,9 @@ class Difficulty:
 
 
 DIFFICULTIES: dict[str, Difficulty] = {
-    "easy": Difficulty(300, 160, 5, 3),
-    "normal": Difficulty(370, 130, 3, 4),
-    "hard": Difficulty(450, 100, 2, 5),
+    "easy": Difficulty(280, 170, 5, 3),
+    "normal": Difficulty(360, 130, 3, 4),
+    "hard": Difficulty(470, 95, 2, 5),
 }
 
 
