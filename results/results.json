@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "date": "2026-12-20T17:30:37",
+    "player": "Kamila",
+    "difficulty": "normal",
+    "speed": 1.0,
+    "score": 160,
+    "attempt": 1,
+    "bricks_broken": 14,
+    "lives_left": 3,
+    "duration_sec": 31.7,
+    "won": false
+  }
+]
