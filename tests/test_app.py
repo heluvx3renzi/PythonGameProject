@@ -1,5 +1,6 @@
 import contextlib
 import io
+import runpy
 import tempfile
 import unittest
 from pathlib import Path
@@ -29,6 +30,12 @@ class TestArguments(unittest.TestCase):
             with contextlib.redirect_stderr(io.StringIO()):
                 with self.assertRaises(SystemExit):
                     main.parse_args(["--speed", value])
+
+    def test_script_entry_point(self):
+        with mock.patch("game.app.App") as app, \
+                mock.patch("sys.argv", ["main.py"]):
+            runpy.run_module("main", run_name="__main__")
+        app.return_value.run.assert_called_once()
 
     def test_main_runs_app(self):
         with mock.patch("main.App") as app, \
