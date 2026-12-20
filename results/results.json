@@ -10,5 +10,29 @@
     "lives_left": 3,
     "duration_sec": 31.7,
     "won": false
+  },
+  {
+    "date": "2026-12-20T17:34:35",
+    "player": "Nadezhda",
+    "difficulty": "hard",
+    "speed": 1.0,
+    "score": 360,
+    "attempt": 1,
+    "bricks_broken": 30,
+    "lives_left": 0,
+    "duration_sec": 35.7,
+    "won": false
+  },
+  {
+    "date": "2026-12-20T17:34:49",
+    "player": "Nadezhda",
+    "difficulty": "hard",
+    "speed": 1.0,
+    "score": 0,
+    "attempt": 2,
+    "bricks_broken": 0,
+    "lives_left": 2,
+    "duration_sec": 2.3,
+    "won": false
   }
 ]
